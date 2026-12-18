@@ -1,0 +1,10 @@
+# Copy to .dev.vars for local `npm run dev` testing (never commit .dev.vars)
+GOOGLE_CLIENT_ID=your-google-oauth-client-id.apps.googleusercontent.com
+GOOGLE_CLIENT_SECRET=your-google-oauth-client-secret
+GOOGLE_REFRESH_TOKEN=your-google-oauth-refresh-token
+
+# Protect your /mcp endpoint (pass as Authorization: Bearer <MCP_API_KEY> or X-API-Key header)
+MCP_API_KEY=change-this-to-a-strong-random-secret
+
+# Optional: Public URL of your Cloudflare R2 bucket for blogger_upload_image
+R2_PUBLIC_BASE_URL=https://pub-xxxxxxxxxxxxxxxx.r2.dev
